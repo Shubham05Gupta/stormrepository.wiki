@@ -1,8 +1,8 @@
-**********`**APACHE STORM**`**********
+# APACHE STORM
 
 Apache Storm is a free and open source distributed realtime computation system. Storm makes it easy to reliably process unbounded streams of data, doing for realtime processing what Hadoop did for batch processing. 
 
-Storm Components -:
+**Storm Components -:**
 
 Nimbus -: Nimbus is responsible for distributing code around the cluster, assigning tasks to machines, and monitoring for failures.
 
@@ -16,31 +16,31 @@ Spout -:  A spout is a source of streams that generates input tuples to a topolo
 
 Bolt -: A bolt consumes tuple input streams, performs business logic, and potentially can emit new streams.
 
-__**Running Apache Storm on Windows.**__
+### Running Apache Storm on Windows.
 
 Following steps need to be followed :-
 
-# Install Java -:
+**Install Java -:**
 Download and install a JDK (Storm works with both Oracle and OpenJDK 6/7). For this setup I have used JDK 7 from Oracle.
 I installed Java in : 
 C:\Java\jdk1.7.0_04\
 
-# Install Python -:
+**Install Python -:**
 To test the installation, we’ll be deploying the “word count” sample from the storm-starter project which uses a multi-lang bolt written in python. I used python 3.4.3 which can be downloaded here.
 I installed python in:
 C:\Python34
 
-# Install and Run Zookeeper -:
+**Install and Run Zookeeper -:**
 Download Apache Zookeeper 3.3.6 and extract it. Configure and run Zookeeper with the following commands:
 > cd zookeeper-3.3.6
 >copy conf\zoo_sample.cfg conf\zoo.cfg
 >.\bin\zkServer.cmd
 
-# Install Storm -:
+**Install Storm -:**
  The changes that allow Storm to run seamlessly on Windows have not been officially released yet, but you can download a build with those changes incorporated here.
 Extract that file to the location of your choice. I choose C:\
 
-# Configure Environment Variables -:
+### Configure Environment Variables -:
 On Windows Storm requires the STORM_HOME and JAVA_HOME environment variables to be set, as well as some additions to the PATH variable:
 
 JAVA_HOME
