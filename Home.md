@@ -55,9 +55,12 @@ In  PATH  Add
 Deploy the “Word Count” Topology  -:
 Either build the storm-starter project from source, or download a pre-built jar.
 I have downloaded a pre-built jar and placed it in c:\
+
 Deploy the Word Count topology to your local cluster with the storm jar command:
-C:\>storm jar storm-starter-0.0.1-SNAPSHOT-jar-with-dependencies.jar storm.start
-er.WordCountTopology WordCount -c nimbus.host=localhost
+
+**C:\>storm jar storm-starter-0.0.1-SNAPSHOT-jar-with-dependencies.jar storm.start**
+**er.WordCountTopology WordCount -c nimbus.host=localhost**
+
 
 And at last if you reload the Storm UI page, you should now see the “WordCount” topology listed and can click on the link to verify that the topology is processing data.
 
