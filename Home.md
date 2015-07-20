@@ -49,7 +49,9 @@ STORM_HOME
 C:\storm-0.9.1-incubating-SNAPSHOT-12182013
 In  PATH  Add
 %STORM_HOME%\bin;%JAVA_HOME%\bin;C:\Python34;C:\Python34\Lib\site-packages\;C:\Python\scripts\;
-For Example-:
+
+
+**For Example-:**
 Deploy the “Word Count” Topology  -:
 Either build the storm-starter project from source, or download a pre-built jar.
 I have downloaded a pre-built jar and placed it in c:\
